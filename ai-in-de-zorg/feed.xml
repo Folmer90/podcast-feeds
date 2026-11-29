@@ -6,7 +6,7 @@
     <atom:link href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Gemaakt op basis van de wekelijkse AI-zorgscan; tekst en stem zijn met AI gegenereerd.</description>
     <language>nl</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:56:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:34:27 +0000</lastBuildDate>
     <itunes:author>Folmer</itunes:author>
     <itunes:summary>Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Gemaakt op basis van de wekelijkse AI-zorgscan; tekst en stem zijn met AI gegenereerd.</itunes:summary>
     <itunes:image href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/cover.jpg"/>
@@ -23,12 +23,12 @@
     <itunes:block>Yes</itunes:block>
     <item>
       <title>Week 48: wie krijgt de winst van AI in de zorg?</title>
-      <description>Waar het AI-geld in de Amerikaanse zorg naartoe gaat en waarom verzekeraars hun kosten zien stijgen; hoe de Insel Gruppe in Bern kiest welke AI het opschaalt; en waarom de helft van de artsen AI gebruikt, maar vooral algemene tools. Met kanttekeningen bij de bronnen. Gebaseerd op de AI-zorgscan van 23 november 2026.</description>
-      <itunes:summary>Waar het AI-geld in de Amerikaanse zorg naartoe gaat en waarom verzekeraars hun kosten zien stijgen; hoe de Insel Gruppe in Bern kiest welke AI het opschaalt; en waarom de helft van de artsen AI gebruikt, maar vooral algemene tools. Met kanttekeningen bij de bronnen. Gebaseerd op de AI-zorgscan van 23 november 2026.</itunes:summary>
-      <guid isPermaLink="false">ai-in-de-zorg-2026-w48</guid>
-      <pubDate>Sun, 29 Nov 2026 12:56:56 +0000</pubDate>
-      <enclosure url="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/episodes/2026-w48.mp3" length="3409338" type="audio/mpeg"/>
-      <itunes:duration>284</itunes:duration>
+      <description>Drie onderwerpen: waar het AI-geld in de Amerikaanse zorg naartoe gaat en waarom verzekeraars hun kosten zien stijgen; hoe de Insel Gruppe in Bern kiest welke AI het opschaalt; en waarom de helft van de artsen AI gebruikt, maar vooral algemene tools. Met kanttekeningen bij de bronnen. Gebaseerd op de AI-zorgscan van 23 november 2026.</description>
+      <itunes:summary>Drie onderwerpen: waar het AI-geld in de Amerikaanse zorg naartoe gaat en waarom verzekeraars hun kosten zien stijgen; hoe de Insel Gruppe in Bern kiest welke AI het opschaalt; en waarom de helft van de artsen AI gebruikt, maar vooral algemene tools. Met kanttekeningen bij de bronnen. Gebaseerd op de AI-zorgscan van 23 november 2026.</itunes:summary>
+      <guid isPermaLink="false">ai-in-de-zorg-2026-w48-v2</guid>
+      <pubDate>Sun, 29 Nov 2026 14:34:27 +0000</pubDate>
+      <enclosure url="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/episodes/2026-w48-v2.mp3" length="4084237" type="audio/mpeg"/>
+      <itunes:duration>340</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
