@@ -6,7 +6,7 @@
     <atom:link href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Gemaakt op basis van de wekelijkse AI-zorgscan; tekst en stem zijn met AI gegenereerd.</description>
     <language>nl</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:56:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:57:33 +0000</lastBuildDate>
     <itunes:author>Folmer</itunes:author>
     <itunes:summary>Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Gemaakt op basis van de wekelijkse AI-zorgscan; tekst en stem zijn met AI gegenereerd.</itunes:summary>
     <itunes:image href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/cover.jpg"/>
@@ -21,6 +21,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Week 50: AI in de zorg is ruim verdubbeld, en nu?</title>
+      <description>Hoe het AI-gebruik in de Nederlandse zorg in één jaar van 17 naar 44 procent ging; waarom een Londens kinderziekenhuis zijn eerste AI-agents op facturen zet; en hoe een Amerikaanse verzekeraar en een ziekenhuis samen de machtiging automatiseren. Met kanttekeningen bij de bronnen. Gebaseerd op de AI-zorgscan van 7 december 2026.</description>
+      <itunes:summary>Hoe het AI-gebruik in de Nederlandse zorg in één jaar van 17 naar 44 procent ging; waarom een Londens kinderziekenhuis zijn eerste AI-agents op facturen zet; en hoe een Amerikaanse verzekeraar en een ziekenhuis samen de machtiging automatiseren. Met kanttekeningen bij de bronnen. Gebaseerd op de AI-zorgscan van 7 december 2026.</itunes:summary>
+      <guid isPermaLink="false">ai-in-de-zorg-2026-w50</guid>
+      <pubDate>Mon, 07 Dec 2026 03:57:33 +0000</pubDate>
+      <enclosure url="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/episodes/2026-w50.mp3" length="4750359" type="audio/mpeg"/>
+      <itunes:duration>396</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Week 49: Frankrijk zet de regels voor AI in de zorg op papier</title>
       <description>Hoe de Franse zorgautoriteit en privacytoezichthouder samen één gids voor AI in de zorg maakten; waarom het Catharina Ziekenhuis een Amerikaans waarschuwingsmodel eerst stil test; en hoe twaalf ouderenzorgorganisaties samen met AI beginnen. Met kanttekeningen bij de bronnen. Gebaseerd op de AI-zorgscan van 30 november 2026.</description>
