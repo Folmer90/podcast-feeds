@@ -6,7 +6,7 @@
     <atom:link href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Op basis van de wekelijkse AI-zorgscan. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</description>
     <language>nl</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:27:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:53:09 +0000</lastBuildDate>
     <itunes:author>Folmer</itunes:author>
     <itunes:summary>Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Op basis van de wekelijkse AI-zorgscan. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</itunes:summary>
     <itunes:image href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/cover.jpg"/>
@@ -25,10 +25,10 @@
       <title>Week 51: hoe betrouwbaar is het snelle antwoord van medische AI?</title>
       <description>Populaire medische AI-tools spreken in ongeveer de helft van hun conclusies het bewijs tegen; de OESO ziet een rol voor AI in de Nederlandse ouderenzorg, maar geen bewijs dat het de kosten remt; en een AI-model uit Amerika moet eerst op Nederlandse patiënten getoetst worden. Gebaseerd op de AI-zorgscan van 14 december 2026.</description>
       <itunes:summary>Populaire medische AI-tools spreken in ongeveer de helft van hun conclusies het bewijs tegen; de OESO ziet een rol voor AI in de Nederlandse ouderenzorg, maar geen bewijs dat het de kosten remt; en een AI-model uit Amerika moet eerst op Nederlandse patiënten getoetst worden. Gebaseerd op de AI-zorgscan van 14 december 2026.</itunes:summary>
-      <guid isPermaLink="false">ai-in-de-zorg-2026-w51-v4</guid>
-      <pubDate>Wed, 16 Dec 2026 13:27:49 +0000</pubDate>
-      <enclosure url="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/episodes/2026-w51-v4.mp3" length="3236615" type="audio/mpeg"/>
-      <itunes:duration>270</itunes:duration>
+      <guid isPermaLink="false">ai-in-de-zorg-2026-w51-v5</guid>
+      <pubDate>Wed, 16 Dec 2026 14:53:09 +0000</pubDate>
+      <enclosure url="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg/episodes/2026-w51-v5.mp3" length="3230659" type="audio/mpeg"/>
+      <itunes:duration>269</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
