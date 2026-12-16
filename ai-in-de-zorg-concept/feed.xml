@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AI in de zorg (concept)</title>
+    <link>https://folmer90.github.io/podcast-feeds/ai-in-de-zorg-concept/</link>
+    <atom:link href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg-concept/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Conceptversie ter controle, niet delen. Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Gemaakt op basis van de wekelijkse AI-zorgscan; tekst en stem zijn met AI gegenereerd.</description>
+    <language>nl</language>
+    <lastBuildDate></lastBuildDate>
+    <itunes:author>Folmer</itunes:author>
+    <itunes:summary>Conceptversie ter controle, niet delen. Wekelijkse Nederlandstalige briefing van een paar minuten over AI in de zorg: wat er verandert in ziekenhuizen, bij verzekeraars en in de wijk, en wat dat betekent voor de Nederlandse zorg. Gemaakt op basis van de wekelijkse AI-zorgscan; tekst en stem zijn met AI gegenereerd.</itunes:summary>
+    <itunes:image href="https://folmer90.github.io/podcast-feeds/ai-in-de-zorg-concept/cover.jpg"/>
+    <image>
+      <url>https://folmer90.github.io/podcast-feeds/ai-in-de-zorg-concept/cover.jpg</url>
+      <title>AI in de zorg (concept)</title>
+      <link>https://folmer90.github.io/podcast-feeds/ai-in-de-zorg-concept/</link>
+    </image>
+    <itunes:category text="Health &amp; Fitness">
+      <itunes:category text="Medicine"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+
+  </channel>
+</rss>
