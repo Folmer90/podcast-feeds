@@ -6,7 +6,7 @@
     <atom:link href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Conceptversie ter controle, niet delen. Wekelijks in een paar minuten wat er speelt in de gemeenteraad van Wassenaar: de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</description>
     <language>nl</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:53:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:17:09 +0000</lastBuildDate>
     <itunes:author>Folmer</itunes:author>
     <itunes:summary>Conceptversie ter controle, niet delen. Wekelijks in een paar minuten wat er speelt in de gemeenteraad van Wassenaar: de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</itunes:summary>
     <itunes:image href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/cover.jpg"/>
@@ -22,13 +22,13 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>CONCEPT Omgevingsvisie 2040 ter inzage en horeca bij De Paauw</title>
-      <description>De raad stemde op 15 december in met de ontwerp-Omgevingsvisie 2040 die nu zes weken ter inzage ligt, en begin januari staan de plannen voor horeca en terrassen bij De Paauw op de agenda. Ook is de Najaarsnota 2026 aangenomen met een positief saldo. Op basis van openbare raadsstukken van Wassenaar.</description>
-      <itunes:summary>De raad stemde op 15 december in met de ontwerp-Omgevingsvisie 2040 die nu zes weken ter inzage ligt, en begin januari staan de plannen voor horeca en terrassen bij De Paauw op de agenda. Ook is de Najaarsnota 2026 aangenomen met een positief saldo. Op basis van openbare raadsstukken van Wassenaar.</itunes:summary>
-      <guid isPermaLink="false">wassenaar-in-de-raad-concept-2026-w51-9ea8498890</guid>
-      <pubDate>Tue, 22 Dec 2026 03:53:39 +0000</pubDate>
-      <enclosure url="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/episodes/2026-w51.mp3" length="3575789" type="audio/mpeg"/>
-      <itunes:duration>298</itunes:duration>
+      <title>CONCEPT "Raad beslist opnieuw over extra woning Rijksstraatweg 785"</title>
+      <description>"Deze week: Raad beslist opnieuw over extra woning Rijksstraatweg 785; Betaald parkeren De Wassenaarse Slag: college wil toetreden tot parkeercoöperatie; Raad bespreekt extra kredieten voor De Paauw: aankleding en parkeervoorziening; Wassenaar werkt regionaal samen over werk, scholing en vouchers; Geleiderail moet fietsers op de Ommedijkseweg beschermen. Op basis van openbare raadsstukken van Wassenaar."</description>
+      <itunes:summary>"Deze week: Raad beslist opnieuw over extra woning Rijksstraatweg 785; Betaald parkeren De Wassenaarse Slag: college wil toetreden tot parkeercoöperatie; Raad bespreekt extra kredieten voor De Paauw: aankleding en parkeervoorziening; Wassenaar werkt regionaal samen over werk, scholing en vouchers; Geleiderail moet fietsers op de Ommedijkseweg beschermen. Op basis van openbare raadsstukken van Wassenaar."</itunes:summary>
+      <guid isPermaLink="false">wassenaar-in-de-raad-concept-2026-w52-5c7b38b9a1</guid>
+      <pubDate>Sun, 27 Dec 2026 15:17:09 +0000</pubDate>
+      <enclosure url="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/episodes/2026-w52.mp3" length="2954493" type="audio/mpeg"/>
+      <itunes:duration>246</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
