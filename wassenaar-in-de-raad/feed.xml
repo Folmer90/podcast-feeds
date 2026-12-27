@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wassenaar in de raad</title>
+    <title>Gemeenteraad Wassenaar</title>
     <link>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad/</link>
     <atom:link href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Wekelijks in een paar minuten wat er speelt in de gemeenteraad van Wassenaar: de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</description>
@@ -9,10 +9,10 @@
     <lastBuildDate></lastBuildDate>
     <itunes:author>Folmer en Margot</itunes:author>
     <itunes:summary>Wekelijks in een paar minuten wat er speelt in de gemeenteraad van Wassenaar: de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</itunes:summary>
-    <itunes:image href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad/cover.jpg?v=28f6d80d"/>
+    <itunes:image href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad/cover.jpg?v=e74b6a1f"/>
     <image>
-      <url>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad/cover.jpg?v=28f6d80d</url>
-      <title>Wassenaar in de raad</title>
+      <url>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad/cover.jpg?v=e74b6a1f</url>
+      <title>Gemeenteraad Wassenaar</title>
       <link>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad/</link>
     </image>
     <itunes:category text="News">

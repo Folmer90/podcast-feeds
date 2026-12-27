@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Wassenaar in de raad (concept)</title>
+    <title>Gemeenteraad Wassenaar (concept)</title>
     <link>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/</link>
     <atom:link href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Conceptversie ter controle, niet delen. Wekelijks in een paar minuten wat er speelt in de gemeenteraad van Wassenaar: de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</description>
     <language>nl</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:17:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:32:47 +0000</lastBuildDate>
     <itunes:author>Folmer en Margot</itunes:author>
     <itunes:summary>Conceptversie ter controle, niet delen. Wekelijks in een paar minuten wat er speelt in de gemeenteraad van Wassenaar: de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</itunes:summary>
-    <itunes:image href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/cover.jpg?v=28f6d80d"/>
+    <itunes:image href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/cover.jpg?v=e74b6a1f"/>
     <image>
-      <url>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/cover.jpg?v=28f6d80d</url>
-      <title>Wassenaar in de raad (concept)</title>
+      <url>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/cover.jpg?v=e74b6a1f</url>
+      <title>Gemeenteraad Wassenaar (concept)</title>
       <link>https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/</link>
     </image>
     <itunes:category text="News">
@@ -25,10 +25,10 @@
       <title>CONCEPT Raad beslist opnieuw over extra woning Rijksstraatweg 785</title>
       <description>Deze week: Raad beslist opnieuw over extra woning Rijksstraatweg 785; Betaald parkeren De Wassenaarse Slag: college wil toetreden tot parkeercoöperatie; Raad bespreekt extra kredieten voor De Paauw: aankleding en parkeervoorziening; Wassenaar werkt regionaal samen over werk, scholing en vouchers; Geleiderail moet fietsers op de Ommedijkseweg beschermen. Op basis van openbare raadsstukken van Wassenaar.</description>
       <itunes:summary>Deze week: Raad beslist opnieuw over extra woning Rijksstraatweg 785; Betaald parkeren De Wassenaarse Slag: college wil toetreden tot parkeercoöperatie; Raad bespreekt extra kredieten voor De Paauw: aankleding en parkeervoorziening; Wassenaar werkt regionaal samen over werk, scholing en vouchers; Geleiderail moet fietsers op de Ommedijkseweg beschermen. Op basis van openbare raadsstukken van Wassenaar.</itunes:summary>
-      <guid isPermaLink="false">wassenaar-in-de-raad-concept-2026-w52-5c7b38b9a1</guid>
-      <pubDate>Sun, 27 Dec 2026 15:17:09 +0000</pubDate>
-      <enclosure url="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/episodes/2026-w52.mp3" length="2954493" type="audio/mpeg"/>
-      <itunes:duration>246</itunes:duration>
+      <guid isPermaLink="false">wassenaar-in-de-raad-concept-2026-w52-3afff73319</guid>
+      <pubDate>Sun, 27 Dec 2026 16:32:47 +0000</pubDate>
+      <enclosure url="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/episodes/2026-w52.mp3" length="2901516" type="audio/mpeg"/>
+      <itunes:duration>242</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
