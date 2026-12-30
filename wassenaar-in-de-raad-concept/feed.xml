@@ -6,7 +6,7 @@
     <atom:link href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Conceptversie ter controle, niet delen. Je wekelijkse update over de gemeenteraad van Wassenaar, door inwoners. In een paar minuten de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken, soms aangevuld met lokaal nieuws. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</description>
     <language>nl</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:41:01 +0000</lastBuildDate>
+    <lastBuildDate></lastBuildDate>
     <itunes:author>Folmer en Margot</itunes:author>
     <itunes:summary>Conceptversie ter controle, niet delen. Je wekelijkse update over de gemeenteraad van Wassenaar, door inwoners. In een paar minuten de belangrijkste onderwerpen, wat er voorligt en de argumenten voor en tegen. Neutraal en los van politieke partijen. Op basis van openbare raadsstukken, soms aangevuld met lokaal nieuws. Gemaakt met AI, gecheckt door een mens: Folmer luistert elke aflevering eerst zelf en stuurt bij voordat hij online komt.</itunes:summary>
     <itunes:image href="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/cover.jpg?v=d112c9e5"/>
@@ -21,16 +21,6 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <item>
-      <title>CONCEPT Raad beslist opnieuw over extra woning Rijksstraatweg 785</title>
-      <description>Deze week: Raad beslist opnieuw over extra woning Rijksstraatweg 785; Betaald parkeren De Wassenaarse Slag: college wil toetreden tot parkeercoöperatie; Raad bespreekt extra kredieten voor De Paauw: aankleding en parkeervoorziening; Wassenaar werkt regionaal samen over werk, scholing en vouchers; Geleiderail moet fietsers op de Ommedijkseweg beschermen. Op basis van openbare raadsstukken van Wassenaar.</description>
-      <itunes:summary>Deze week: Raad beslist opnieuw over extra woning Rijksstraatweg 785; Betaald parkeren De Wassenaarse Slag: college wil toetreden tot parkeercoöperatie; Raad bespreekt extra kredieten voor De Paauw: aankleding en parkeervoorziening; Wassenaar werkt regionaal samen over werk, scholing en vouchers; Geleiderail moet fietsers op de Ommedijkseweg beschermen. Op basis van openbare raadsstukken van Wassenaar.</itunes:summary>
-      <guid isPermaLink="false">wassenaar-in-de-raad-concept-2026-w52-f242e12a26</guid>
-      <pubDate>Mon, 28 Dec 2026 06:41:01 +0000</pubDate>
-      <enclosure url="https://folmer90.github.io/podcast-feeds/wassenaar-in-de-raad-concept/episodes/2026-w52.mp3" length="2980197" type="audio/mpeg"/>
-      <itunes:duration>248</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
+
   </channel>
 </rss>
